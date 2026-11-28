@@ -1,0 +1,13 @@
+# dsh-agentmemory — bundle patch.
+#
+# One Host row: the read-only routes that read the local agentmemory daemon and
+# the Client half that draws the sidebar row and the page.
+#
+# Optional row config — every key has a default:
+#   baseUrl:    http://localhost:3111          # also $AGENTMEMORY_URL
+#   secret:     ''                             # also $AGENTMEMORY_SECRET
+#   secretFile: ~/.agentmemory/secret
+#   timeoutMs:  20000
+- insert:
+    - id: agentmemory-view
+      name: 'dsh-agentmemory'

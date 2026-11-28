@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory",
+    "description": "Adds a «Memory» row to the left sidebar that opens a full page over the local agentmemory daemon: memories with their content and concepts, lessons, sessions and memory slots. Search filters the open tab, the project menu narrows memories, lessons and sessions, and a metric tile or the tabs switch the list. The page is read-only — it never saves, edits or forgets anything. It reads the daemon at http://localhost:3111 (or $AGENTMEMORY_URL) over a same-origin Host route, so the bearer key stays on this machine and the browser never calls the daemon directly; the key comes from the plugin row config, then $AGENTMEMORY_SECRET, then ~/.agentmemory/secret. Records load from the daemon on first open and are refreshed on demand. When the daemon is not running the page says so and offers a retry. Turning the plugin off removes the sidebar row and the routes.",
+    "detail": "docs/DETAIL.md"
+  }
+}

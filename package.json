@@ -1,0 +1,74 @@
+{
+  "name": "dsh-agentmemory",
+  "version": "0.1.0",
+  "description": "Read-only agentmemory viewer in the left sidebar of DeepSeek Harness: memories, lessons, sessions and slots of the local daemon, searchable and filterable by project.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "maxisoft-git",
+    "url": "https://github.com/maxisoft-git"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxisoft-git/dsh-agentmemory.git"
+  },
+  "homepage": "https://github.com/maxisoft-git/dsh-agentmemory#readme",
+  "bugs": {
+    "url": "https://github.com/maxisoft-git/dsh-agentmemory/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "agentmemory",
+    "memory",
+    "sidebar",
+    "sessions",
+    "viewer"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets",
+    "README*.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "SECURITY-AUDIT.md"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "scripts": {
+    "verify": "node scripts/verify-bundle.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

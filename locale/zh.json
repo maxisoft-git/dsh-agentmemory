@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "记忆",
+    "description": "在左侧边栏添加一行 `Memory`，打开一个覆盖本地 agentmemory 守护进程的整页视图：带内容和概念的记忆、教训、会话与记忆槽位。搜索过滤当前标签页，项目菜单收窄记忆、教训和会话，计数块或标签页切换列表。该页面只读——从不保存、修改或遗忘任何内容。它通过同源的 Host 路由读取 `http://localhost:3111`（或 `$AGENTMEMORY_URL`）上的守护进程，因此 bearer 密钥留在这台机器上，浏览器从不直接调用守护进程；密钥依次取自插件行配置、`$AGENTMEMORY_SECRET`、`~/.agentmemory/secret`。记录在首次打开时加载，并按需刷新。守护进程未运行时页面会说明这一点并提供重试。关闭插件会移除侧边栏行和路由。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
