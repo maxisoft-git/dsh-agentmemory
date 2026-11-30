@@ -1,7 +1,7 @@
 {
   "name": "dsh-agentmemory",
   "version": "0.1.0",
-  "description": "Read-only agentmemory viewer in the left sidebar of DeepSeek Harness: memories, lessons, sessions and slots of the local daemon, searchable and filterable by project.",
+  "description": "Read-only agentmemory viewer in the left sidebar of DeepSeek Harness: memories, lessons, sessions and slots of the local daemon, with per-tab search and a project filter on memories, lessons and sessions.",
   "type": "module",
   "license": "MIT",
   "author": {
